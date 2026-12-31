@@ -1,0 +1,89 @@
+{
+  "status": "EXPLORATORY_UNSTABLE_DO_NOT_REPORT_AS_POPULATION_EFFECT",
+  "stratum_definition": "f32_ann vs bq_ann",
+  "uncertain_label_bound": "exact coefficient sign over shared response IDs",
+  "selected_counts": {
+    "bge-m3": {
+      "ann_new": 120,
+      "ann_neither": 40,
+      "ann_lost": 40,
+      "ann_both": 20
+    },
+    "qwen3-emb-0.6b": {
+      "ann_new": 120,
+      "ann_both": 20,
+      "ann_neither": 40,
+      "ann_lost": 40
+    },
+    "mxbai-large": {
+      "ann_neither": 40,
+      "ann_new": 120,
+      "ann_lost": 40,
+      "ann_both": 20
+    }
+  },
+  "population_category_shares": {
+    "bge-m3": {
+      "ann_new": 0.014434809027777726,
+      "ann_lost": 0.022636284722222184,
+      "ann_neither": 0.15900334201388866,
+      "ann_both": 0.8039255642361114
+    },
+    "qwen3-emb-0.6b": {
+      "ann_new": 0.011998046874999967,
+      "ann_lost": 0.01668690682870356,
+      "ann_neither": 0.1823922453703706,
+      "ann_both": 0.7889228009259258
+    },
+    "mxbai-large": {
+      "ann_new": 0.015968084490740646,
+      "ann_lost": 0.020845269097222105,
+      "ann_neither": 0.21374975405092547,
+      "ann_both": 0.7494368923611118
+    }
+  },
+  "models": {
+    "bge-m3": {
+      "standardized_difference_bounds_pp": [
+        0.019137659143518233,
+        0.055224681712962555
+      ],
+      "counts_by_category": {
+        "ann_new": 120,
+        "ann_lost": 40,
+        "ann_neither": 40,
+        "ann_both": 20
+      },
+      "uncertain_unique_items": 3,
+      "interpretation": "Do not include as main or secondary manuscript estimate; small ann_both stratum is high leverage."
+    },
+    "qwen3-emb-0.6b": {
+      "standardized_difference_bounds_pp": [
+        -4.0097755714699055,
+        -3.9680583043981468
+      ],
+      "counts_by_category": {
+        "ann_new": 120,
+        "ann_lost": 40,
+        "ann_neither": 40,
+        "ann_both": 20
+      },
+      "uncertain_unique_items": 1,
+      "interpretation": "Do not include as main or secondary manuscript estimate; small ann_both stratum is high leverage."
+    },
+    "mxbai-large": {
+      "standardized_difference_bounds_pp": [
+        0.16079462046682003,
+        0.18740809461805444
+      ],
+      "counts_by_category": {
+        "ann_new": 120,
+        "ann_lost": 40,
+        "ann_neither": 40,
+        "ann_both": 20
+      },
+      "uncertain_unique_items": 2,
+      "interpretation": "Do not include as main or secondary manuscript estimate; small ann_both stratum is high leverage."
+    }
+  }
+}

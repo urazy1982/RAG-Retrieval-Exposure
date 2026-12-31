@@ -1,0 +1,89 @@
+{
+  "M1": {
+    "all_graphs_full_index": true,
+    "build_intents": 28,
+    "build_verification_seconds": {
+      "maximum": 10.6158327560006,
+      "median": 7.652487863500028
+    },
+    "collection_config_and_order_match": true,
+    "complete": true,
+    "csv_matches_raw_identity_and_status": true,
+    "execution": {
+      "elapsed_seconds": 245.0812577859997,
+      "experiment": "M1",
+      "retrieval_attempts": 7284,
+      "run_token": "de6e64f35d",
+      "server": {
+        "commit": "48203e414e4e7f639a6d394fb6e4df695f808e51",
+        "title": "qdrant - vector search engine",
+        "version": "1.15.5"
+      },
+      "status": "COMPLETE",
+      "successful_requests": 7284
+    },
+    "expected_builds": 28,
+    "expected_rows": 7284,
+    "incomplete_build_names": [],
+    "missing_rows": 0,
+    "readiness_seconds": {
+      "maximum": 3.0166972540009738,
+      "median": 2.008561938499952
+    },
+    "recorded_rows": 7284,
+    "resource_certified": true,
+    "successful_rows": 7284,
+    "verified_builds": 28
+  },
+  "M2": {
+    "all_graphs_full_index": true,
+    "build_intents": 80,
+    "build_verification_seconds": {
+      "maximum": 9.537995775997842,
+      "median": 8.266126754500874
+    },
+    "collection_config_and_order_match": true,
+    "complete": true,
+    "csv_matches_raw_identity_and_status": true,
+    "execution": {
+      "elapsed_seconds": 664.6288474979992,
+      "experiment": "M2",
+      "retrieval_attempts": 160,
+      "run_token": "933e6ab2c9",
+      "server": {
+        "commit": "48203e414e4e7f639a6d394fb6e4df695f808e51",
+        "title": "qdrant - vector search engine",
+        "version": "1.15.5"
+      },
+      "status": "COMPLETE",
+      "successful_requests": 160
+    },
+    "expected_builds": 80,
+    "expected_rows": 160,
+    "incomplete_build_names": [],
+    "missing_rows": 0,
+    "readiness_seconds": {
+      "maximum": 3.0904235829984827,
+      "median": 2.0583872949982833
+    },
+    "recorded_rows": 160,
+    "resource_certified": true,
+    "successful_rows": 160,
+    "verified_builds": 80
+  },
+  "changed_frozen_input_or_source_files": [],
+  "freeze_links_valid": true,
+  "frozen_qdrant_exact_vs_numpy_float32": {
+    "cases": 1821,
+    "exposure_disagreement_sids": [],
+    "top5_order_disagreement_sids": [],
+    "top5_set_disagreement_sids": []
+  },
+  "graphs_with_binary_fingerprints": {
+    "M1": 28,
+    "M2": 80
+  },
+  "historic_collections_mutated": false,
+  "historical_storage_opened_by_runner": false,
+  "insertion_order_fingerprint_mismatches": []
+}

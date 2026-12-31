@@ -1,0 +1,13 @@
+{
+  "elapsed_seconds": 245.0812577859997,
+  "experiment": "M1",
+  "retrieval_attempts": 7284,
+  "run_token": "de6e64f35d",
+  "server": {
+    "commit": "48203e414e4e7f639a6d394fb6e4df695f808e51",
+    "title": "qdrant - vector search engine",
+    "version": "1.15.5"
+  },
+  "status": "COMPLETE",
+  "successful_requests": 7284
+}

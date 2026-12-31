@@ -1,0 +1,70 @@
+{
+  "counts": {
+    "third_rows": 64,
+    "fourth_rows": 64,
+    "earlier_disputed_rows": 64,
+    "all_records": 1076,
+    "unresolved_items": 42
+  },
+  "statuses_by_dimension": {
+    "UNRESOLVED_2_U": 16,
+    "UNANIMOUS_4": 127,
+    "UNRESOLVED_SPLIT_OR_UNCERTAIN": 26,
+    "MAJORITY_3_WITH_U": 17,
+    "MAJORITY_3_TO_1": 6
+  },
+  "disagreement_dimensions": {
+    "ref_A": 22,
+    "ref_B": 37,
+    "abstains": 6
+  },
+  "third_fourth_agreement_counts": {
+    "ref_A": 49,
+    "ref_B": 39,
+    "abstains": 63
+  },
+  "unresolved_ids": [
+    "G00001",
+    "G00012",
+    "G00017",
+    "G00069",
+    "G00086",
+    "G00114",
+    "G00128",
+    "G00157",
+    "G00248",
+    "G00250",
+    "G00255",
+    "G00293",
+    "G00299",
+    "G00302",
+    "G00316",
+    "G00378",
+    "G00384",
+    "G00386",
+    "G00403",
+    "G00412",
+    "G00454",
+    "G00459",
+    "G00505",
+    "G00515",
+    "G00590",
+    "G00595",
+    "G00622",
+    "G00662",
+    "G00669",
+    "G00683",
+    "G00695",
+    "G00699",
+    "G00702",
+    "G00743",
+    "G00774",
+    "G00778",
+    "G00848",
+    "G00906",
+    "G00923",
+    "G00997",
+    "G01068",
+    "G01070"
+  ]
+}

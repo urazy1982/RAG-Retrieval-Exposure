@@ -1,0 +1,16 @@
+# Reproduction guide
+
+Run `python3 verify.py` on a fresh extraction. It checks the released files, the item histogram, the primary contrasts, sampling strata, exploratory bounds and the M1/M2 paired outcomes. For Git checkouts, the included attributes keep line endings stable. Run analyses in a separate copy because some scripts overwrite archived results.
+
+The figure scripts require Matplotlib. From the root, create a new directory called plots and run the following to regenerate Figures 1, 2, 5 and B1.
+
+```bash
+mkdir plots
+python3 scripts/manuscript/make_figs_extra.py results/recomputed/PATH_DECOMPOSITION.json precision_extension/results/tables plots
+```
+
+The source folders contain selected experimental code for reading. Original machine paths in run manifests identify historical inputs. The public integrity and archived-output checks run without private trial archives or a live database. Primary trial-level recomputation and final adjudication require archived inputs available from the corresponding author on request, and a full replay requires the original environments, data and model weights.
+
+For the private archive scripts, set `RAG_EVIDENCE_VAULT` to the directory containing `archives/`. The optional reweighting script also requires `RAG_SENSITIVITY_ARCHIVE` set to the original sensitivity ZIP filename in that directory. Keep private inputs and any regenerated worksheets outside public repositories. See [supplementary inputs](../precision_extension/INPUTS_NOT_INCLUDED.md) for the clean precision study.
+
+RELEASE_SHA256.json covers the payload. SHA256SUMS covers the payload and RELEASE_SHA256.json. Historical input digests describe the original experiment.

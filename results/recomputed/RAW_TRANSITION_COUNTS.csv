@@ -1,0 +1,16 @@
+model,contrast,n_trials,newly_exposed,lost,discordant
+bge-m3,f32_exact->f32_ann,1821,18,71,89
+bge-m3,f32_ann->bq_graph_f32,1821,39,41,80
+bge-m3,bq_graph_f32->bq_ann,1821,362,294,656
+bge-m3,f32_ann->bq_ann,1821,365,299,664
+bge-m3,f32_exact->bq_ann,1821,374,361,735
+qwen3-emb-0.6b,f32_exact->f32_ann,2166,7,65,72
+qwen3-emb-0.6b,f32_ann->bq_graph_f32,2166,42,35,77
+qwen3-emb-0.6b,bq_graph_f32->bq_ann,2166,731,323,1054
+qwen3-emb-0.6b,f32_ann->bq_ann,2166,730,315,1045
+qwen3-emb-0.6b,f32_exact->bq_ann,2166,730,373,1103
+mxbai-large,f32_exact->f32_ann,2342,3,33,36
+mxbai-large,f32_ann->bq_graph_f32,2342,22,15,37
+mxbai-large,bq_graph_f32->bq_ann,2342,892,353,1245
+mxbai-large,f32_ann->bq_ann,2342,893,347,1240
+mxbai-large,f32_exact->bq_ann,2342,892,376,1268

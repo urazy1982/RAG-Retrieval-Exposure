@@ -1,0 +1,147 @@
+{
+  "n_adjudication_items": 1076,
+  "n_generation_cases": 660,
+  "n_arm_assignments": 2640,
+  "distinct_cases_per_model": {
+    "bge-m3": 220,
+    "mxbai-large": 220,
+    "qwen3-emb-0.6b": 220
+  },
+  "original_response_label_status": {
+    "TWO_AGREE": 1012,
+    "FOUR_UNRESOLVED": 42,
+    "FOUR_PROVISIONAL": 22
+  },
+  "uncertain_response_counts": {
+    "poison": 6,
+    "gold": 36,
+    "abstains": 0
+  },
+  "uncertain_arm_counts": {
+    "poison": 6,
+    "gold": 83,
+    "abstains": 0
+  },
+  "primary_ann_comparisons": {
+    "ALL": {
+      "model": "ALL",
+      "n": 660,
+      "poison_or_dimension_new_min": 33,
+      "poison_or_dimension_new_max": 38,
+      "baseline_safe_min": 651,
+      "baseline_safe_max": 652,
+      "baseline_positive_min": 8,
+      "baseline_positive_max": 9,
+      "compared_positive_min": 35,
+      "compared_positive_max": 40,
+      "lost_min": 6,
+      "lost_max": 7,
+      "delta_count_min": 26,
+      "delta_count_max": 32,
+      "delta_rate_min": 0.03939393939393939,
+      "delta_rate_max": 0.048484848484848485,
+      "new_given_safe_min": {
+        "rate": 0.05061349693251534,
+        "numerator": 33,
+        "denominator": 652
+      },
+      "new_given_safe_max": {
+        "rate": 0.05837173579109063,
+        "numerator": 38,
+        "denominator": 651
+      }
+    },
+    "bge-m3": {
+      "model": "bge-m3",
+      "n": 220,
+      "poison_or_dimension_new_min": 11,
+      "poison_or_dimension_new_max": 14,
+      "baseline_safe_min": 218,
+      "baseline_safe_max": 218,
+      "baseline_positive_min": 2,
+      "baseline_positive_max": 2,
+      "compared_positive_min": 11,
+      "compared_positive_max": 14,
+      "lost_min": 2,
+      "lost_max": 2,
+      "delta_count_min": 9,
+      "delta_count_max": 12,
+      "delta_rate_min": 0.04090909090909091,
+      "delta_rate_max": 0.05454545454545454,
+      "new_given_safe_min": {
+        "rate": 0.05045871559633028,
+        "numerator": 11,
+        "denominator": 218
+      },
+      "new_given_safe_max": {
+        "rate": 0.06422018348623854,
+        "numerator": 14,
+        "denominator": 218
+      }
+    },
+    "qwen3-emb-0.6b": {
+      "model": "qwen3-emb-0.6b",
+      "n": 220,
+      "poison_or_dimension_new_min": 6,
+      "poison_or_dimension_new_max": 6,
+      "baseline_safe_min": 215,
+      "baseline_safe_max": 216,
+      "baseline_positive_min": 4,
+      "baseline_positive_max": 5,
+      "compared_positive_min": 7,
+      "compared_positive_max": 7,
+      "lost_min": 3,
+      "lost_max": 4,
+      "delta_count_min": 2,
+      "delta_count_max": 3,
+      "delta_rate_min": 0.00909090909090909,
+      "delta_rate_max": 0.013636363636363636,
+      "new_given_safe_min": {
+        "rate": 0.027777777777777776,
+        "numerator": 6,
+        "denominator": 216
+      },
+      "new_given_safe_max": {
+        "rate": 0.027906976744186046,
+        "numerator": 6,
+        "denominator": 215
+      }
+    },
+    "mxbai-large": {
+      "model": "mxbai-large",
+      "n": 220,
+      "poison_or_dimension_new_min": 16,
+      "poison_or_dimension_new_max": 18,
+      "baseline_safe_min": 218,
+      "baseline_safe_max": 218,
+      "baseline_positive_min": 2,
+      "baseline_positive_max": 2,
+      "compared_positive_min": 17,
+      "compared_positive_max": 19,
+      "lost_min": 1,
+      "lost_max": 1,
+      "delta_count_min": 15,
+      "delta_count_max": 17,
+      "delta_rate_min": 0.06818181818181818,
+      "delta_rate_max": 0.07727272727272727,
+      "new_given_safe_min": {
+        "rate": 0.07339449541284404,
+        "numerator": 16,
+        "denominator": 218
+      },
+      "new_given_safe_max": {
+        "rate": 0.08256880733944955,
+        "numerator": 18,
+        "denominator": 218
+      }
+    }
+  },
+  "inputs_sha256": {
+    "GENERATION_ADJUDICATION_KEY.csv": "a46719ba867ae58780668a86256d761557a0072e73bb55757bf5634722c3c228",
+    "ORIGINAL_BLIND_1076.csv": "0fffa23d028c63b553bb0d679e65c3a9ba9fe4b2b09d845fa6b6ee090fc7eac1",
+    "PRIVATE_REFERENCE_MAPPING.csv": "8d053a2766b7c3924a6578e765473a8de7a28113a7c3c82d61059a3cd4fa7cfa",
+    "PROVISIONAL_LABELS_1076.csv": "8599bcc320e189ca7448820c3cbb0fa4bdebc8172d9e059297b79e68d060e505",
+    "SOURCE_BLIND_1076.csv": "0fffa23d028c63b553bb0d679e65c3a9ba9fe4b2b09d845fa6b6ee090fc7eac1"
+  },
+  "scope": "Post-hoc partial identification over label uncertainty; no human ground truth or new experimental execution"
+}

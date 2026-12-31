@@ -1,0 +1,125 @@
+{
+ "bge-m3": {
+  "sampled": 1821,
+  "strata": {
+   "both_exposed": {
+    "sampled": 300,
+    "weight": [
+     316.47
+    ],
+    "population": 94941
+   },
+   "new_exposure": {
+    "sampled": 521,
+    "weight": [
+     1.0
+    ],
+    "population": 521
+   },
+   "lost_exposure": {
+    "sampled": 400,
+    "weight": [
+     4.585
+    ],
+    "population": 1834
+   },
+   "both_safe": {
+    "sampled": 600,
+    "weight": [
+     29.84
+    ],
+    "population": 17904
+   }
+  },
+  "weight_range": [
+   1.0,
+   316.47
+  ],
+  "kish_ess": 433.8477575996168,
+  "raw_new": 374,
+  "raw_lost": 361,
+  "index_builds": 7
+ },
+ "qwen3-emb-0.6b": {
+  "sampled": 2166,
+  "strata": {
+   "new_exposure": {
+    "sampled": 866,
+    "weight": [
+     1.0
+    ],
+    "population": 866
+   },
+   "both_safe": {
+    "sampled": 600,
+    "weight": [
+     33.888333333333335
+    ],
+    "population": 20333
+   },
+   "lost_exposure": {
+    "sampled": 400,
+    "weight": [
+     5.08
+    ],
+    "population": 2032
+   },
+   "both_exposed": {
+    "sampled": 300,
+    "weight": [
+     306.56333333333333
+    ],
+    "population": 91969
+   }
+  },
+  "weight_range": [
+   1.0,
+   306.56333333333333
+  ],
+  "kish_ess": 459.2919397145226,
+  "raw_new": 730,
+  "raw_lost": 373,
+  "index_builds": 8
+ },
+ "mxbai-large": {
+  "sampled": 2342,
+  "strata": {
+   "new_exposure": {
+    "sampled": 1042,
+    "weight": [
+     1.0
+    ],
+    "population": 1042
+   },
+   "both_safe": {
+    "sampled": 600,
+    "weight": [
+     40.57666666666667
+    ],
+    "population": 24346
+   },
+   "both_exposed": {
+    "sampled": 300,
+    "weight": [
+     290.12333333333333
+    ],
+    "population": 87037
+   },
+   "lost_exposure": {
+    "sampled": 400,
+    "weight": [
+     6.9375
+    ],
+    "population": 2775
+   }
+  },
+  "weight_range": [
+   1.0,
+   290.12333333333333
+  ],
+  "kish_ess": 505.37787975671307,
+  "raw_new": 892,
+  "raw_lost": 376,
+  "index_builds": 8
+ }
+}

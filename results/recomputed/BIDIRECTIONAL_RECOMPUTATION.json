@@ -1,0 +1,95 @@
+{
+  "bge-m3": {
+    "n_trials": 1821,
+    "n_article_clusters": 243,
+    "bootstrap_replicates": 3000,
+    "f32_exact_exposure": 0.8400607638888887,
+    "f32_ann_exposure": 0.8265618489583334,
+    "bq_ann_exposure": 0.8183603732638889,
+    "exact_to_binary": {
+      "new_unconditional": 0.003496875,
+      "lost_unconditional": 0.025197265624999993,
+      "net": -0.021700390625,
+      "net_ci95": [
+        -0.03333185439201495,
+        -0.011884698515653384
+      ],
+      "conditional_new_given_exact_safe": 0.021863772048846677,
+      "conditional_new_ci95": [
+        0.016505455431314976,
+        0.02833159070044208
+      ]
+    },
+    "f32ann_to_binary": {
+      "new_unconditional": 0.014434809027777776,
+      "lost_unconditional": 0.02263628472222222,
+      "net": -0.008201475694444441,
+      "net_ci95": [
+        -0.023167479748263983,
+        0.007255385841470157
+      ]
+    }
+  },
+  "qwen3-emb-0.6b": {
+    "n_trials": 2166,
+    "n_article_clusters": 248,
+    "bootstrap_replicates": 3000,
+    "f32_exact_exposure": 0.8159809027777778,
+    "f32_ann_exposure": 0.8056097077546297,
+    "bq_ann_exposure": 0.8009208478009259,
+    "exact_to_binary": {
+      "new_unconditional": 0.0066222945601851855,
+      "lost_unconditional": 0.021682349537037033,
+      "net": -0.015060054976851851,
+      "net_ci95": [
+        -0.024181094729030767,
+        -0.008316513246077488
+      ],
+      "conditional_new_given_exact_safe": 0.035986996241961104,
+      "conditional_new_ci95": [
+        0.029321304961237242,
+        0.04321249811666651
+      ]
+    },
+    "f32ann_to_binary": {
+      "new_unconditional": 0.011998046875,
+      "lost_unconditional": 0.0166869068287037,
+      "net": -0.004688859953703703,
+      "net_ci95": [
+        -0.013668348096680511,
+        0.004518289926221749
+      ]
+    }
+  },
+  "mxbai-large": {
+    "n_trials": 2342,
+    "n_article_clusters": 247,
+    "bootstrap_replicates": 3000,
+    "f32_exact_exposure": 0.7796180555555556,
+    "f32_ann_exposure": 0.7702821614583334,
+    "bq_ann_exposure": 0.765404976851852,
+    "exact_to_binary": {
+      "new_unconditional": 0.008430150462962962,
+      "lost_unconditional": 0.022643229166666667,
+      "net": -0.014213078703703705,
+      "net_ci95": [
+        -0.01903388396655965,
+        -0.009795568835312922
+      ],
+      "conditional_new_given_exact_safe": 0.038252455228191796,
+      "conditional_new_ci95": [
+        0.029305525867057106,
+        0.048030962746743976
+      ]
+    },
+    "f32ann_to_binary": {
+      "new_unconditional": 0.01596808449074074,
+      "lost_unconditional": 0.020845269097222223,
+      "net": -0.004877184606481482,
+      "net_ci95": [
+        -0.013477475912513727,
+        0.005687838748450544
+      ]
+    }
+  }
+}

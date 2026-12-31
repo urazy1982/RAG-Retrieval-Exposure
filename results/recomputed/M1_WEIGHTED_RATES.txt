@@ -1,0 +1,6 @@
+f32_1_to_f32_2   p_new  2.14  p_lost  1.16  turnover 1.33  net -0.61  pi 83.2
+f32_1_to_bq_1    p_new  5.25  p_lost  2.73  turnover 3.15  net -1.39  pi 83.2
+f32_1_to_bq_2    p_new  5.74  p_lost  2.71  turnover 3.22  net -1.29  pi 83.2
+f32_2_to_bq_1    p_new  6.63  p_lost  2.34  turnover 3.09  net -0.78  pi 82.6
+f32_2_to_bq_2    p_new  7.15  p_lost  2.34  turnover 3.18  net -0.69  pi 82.6
+bq_1_to_bq_2     p_new  2.40  p_lost  0.42  turnover 0.78  net +0.09  pi 81.8

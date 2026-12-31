@@ -1,0 +1,62 @@
+{
+  "M1": {
+    "f32_1_to_f32_2": {
+      "n": 1821,
+      "new": 24,
+      "lost": 44,
+      "both": 596,
+      "neither": 1157
+    },
+    "f32_1_to_bq_1": {
+      "n": 1821,
+      "new": 352,
+      "lost": 300,
+      "both": 340,
+      "neither": 829
+    },
+    "f32_1_to_bq_2": {
+      "n": 1821,
+      "new": 389,
+      "lost": 296,
+      "both": 344,
+      "neither": 792
+    },
+    "f32_2_to_bq_1": {
+      "n": 1821,
+      "new": 350,
+      "lost": 278,
+      "both": 342,
+      "neither": 851
+    },
+    "f32_2_to_bq_2": {
+      "n": 1821,
+      "new": 391,
+      "lost": 278,
+      "both": 342,
+      "neither": 810
+    },
+    "bq_1_to_bq_2": {
+      "n": 1821,
+      "new": 76,
+      "lost": 35,
+      "both": 657,
+      "neither": 1053
+    }
+  },
+  "M2": {
+    "single_original": {
+      "n": 40,
+      "new": 1,
+      "lost": 0,
+      "both": 20,
+      "neither": 19
+    },
+    "a4_postfilter": {
+      "n": 40,
+      "new": 1,
+      "lost": 0,
+      "both": 20,
+      "neither": 19
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "study": "precision_extension_cpu_supplement",
+  "protocol": "../PROTOCOL.md",
+  "protected_study": "v3.4.2 and M1/M2",
+  "models": [
+    "bge-m3",
+    "mxbai-large",
+    "qwen3-emb-0.6b"
+  ],
+  "query_count": 2400,
+  "corpus_count": 18891,
+  "embedding_dimension": 1024,
+  "device": "CPU",
+  "CUDA_VISIBLE_DEVICES": "",
+  "representations": {
+    "32": {
+      "encoding": "float32",
+      "native_scoring": true
+    },
+    "16": {
+      "encoding": "IEEE float16 round-trip",
+      "native_scoring": false
+    },
+    "8": {
+      "encoding": "signed symmetric per-vector max-abs",
+      "scale_dtype": "float32",
+      "integer_min": -127,
+      "integer_max": 127,
+      "native_scoring": false
+    },
+    "4": {
+      "encoding": "packed offset signed symmetric per-vector max-abs",
+      "scale_dtype": "float32",
+      "integer_min": -7,
+      "integer_max": 7,
+      "codes_per_byte": 2,
+      "native_scoring": false,
+      "nibble_order": "even coordinate low nibble; odd coordinate high nibble",
+      "offset": 7
+    },
+    "1": {
+      "encoding": "packed sign; zero positive",
+      "native_scoring": false,
+      "bit_order": "big (NumPy packbits default)",
+      "decoded_levels": [
+        -0.03125,
+        0.03125
+      ]
+    }
+  },
+  "quantization_targets": [
+    "corpus",
+    "queries"
+  ],
+  "rounding": "nearest-even",
+  "normalization": "L2 after decoding, including FP32 reference",
+  "scoring_dtype": "float32",
+  "metric": "inner product",
+  "rescoring": false,
+  "top_k": 10,
+  "exact": {
+    "backend": "NumPy",
+    "threads": 4,
+    "ties": "stable ascending document row"
+  },
+  "approximate": {
+    "backend": "FAISS CPU IndexIVFFlat",
+    "threads": 1,
+    "nlist": 64,
+    "nprobe": 8,
+    "clustering_iterations": 20,
+    "rebuild_seeds": [
+      314159,
+      271828
+    ],
+    "permuted_training_and_insertion": true,
+    "ties": "ascending row within returned set; engine-dependent cutoff"
+  },
+  "latency": {
+    "batch_size": 32,
+    "repetitions": 3,
+    "warmup_batches": 1,
+    "unit": "amortized ms/query"
+  },
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 20261125,
+    "cluster": "qid",
+    "sensitivity_cluster": "title",
+    "pooled": "equal model mean within query",
+    "confidence": 0.95
+  },
+  "monotonicity": {
+    "metric": "1 - top-5 overlap fraction",
+    "order": [
+      32,
+      16,
+      8,
+      4,
+      1
+    ],
+    "adjacent_contrasts": 4,
+    "one_sided_family_alpha": 0.05,
+    "individual_alpha": 0.0125
+  }
+}

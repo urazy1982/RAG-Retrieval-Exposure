@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the article below."
+title: "RAG-Retrieval-Exposure: Reproducibility Package for Configuration-Dependent Poisoning Exposure in Quantized RAG"
+type: software
+version: 1.0.1-student
+date-released: 2026-12-31
+license: MIT
+authors:
+  - family-names: "Ünal"
+    given-names: "Muhammet"
+    orcid: "https://orcid.org/0000-0002-2652-3278"
+  - family-names: "Yavanoğlu"
+    given-names: "Uraz"
+    orcid: "https://orcid.org/0000-0001-8358-8150"
+    affiliation: "Department of Computer Engineering, Faculty of Engineering, Gazi University, Ankara, Türkiye"
+    email: "uraz@gazi.edu.tr"
+keywords:
+  - retrieval-augmented generation
+  - corpus poisoning
+  - binary quantization
+  - HNSW
+  - vector databases
+  - security auditing
+preferred-citation:
+  type: article
+  title: "Configuration-Dependent Poisoning Exposure in Quantized RAG"
+  authors:
+    - family-names: "Ünal"
+      given-names: "Muhammet"
+      orcid: "https://orcid.org/0000-0002-2652-3278"
+    - family-names: "Yavanoğlu"
+      given-names: "Uraz"
+      orcid: "https://orcid.org/0000-0001-8358-8150"
+  journal: "Applied Sciences"
+  status: submitted
+  year: 2026

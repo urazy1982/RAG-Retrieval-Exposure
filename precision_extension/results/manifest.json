@@ -1,0 +1,1533 @@
+{
+  "code_sha256": "a2702774ec94d6998719b895988a787fd49db458f8ccf08295583fe38c220c7e",
+  "cpu_threads_ann": 1,
+  "cpu_threads_exact": 4,
+  "cuda_visible_devices": "",
+  "docids_sha256": "438ea77f832ca88a0e45dec13c16dffde295c6930991aeed0fe81651d0984e99",
+  "faiss": "1.16.0",
+  "historical_freeze_sha256": "87e7e0cbfaaa7aa3ecf07e056ba3bdad024d44cfa5dae1cbe0761b0e194a1971",
+  "inputs": {
+    "bge-m3": {
+      "corpus": {
+        "identity": {
+          "source": "v2.1 original corpus vectors; G0c verified in v2.5"
+        },
+        "norms": {
+          "max": 1.0000001192092896,
+          "min": 0.9999998807907104
+        },
+        "path": "/home/research/rag_matched_audit_pilot_v1/doc.npy",
+        "sha256": "de71e67774fa64c4b22fb3aba16e7d5552b8d3c21ade259fc5f54762798de80d",
+        "shape": [
+          18891,
+          1024
+        ]
+      },
+      "query_shards": [
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00000.npz",
+          "sha256": "70d61c98dfaf29304ae4d7c2a899f937a486077bf8abd5ce33563364f7b9d7a3"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00020.npz",
+          "sha256": "f35a7a4eb0013bae5e30d668eb59cc1cbfcb5360e8223101730e80546a871d15"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00040.npz",
+          "sha256": "5b5bf7263ee1048de18aa41abc9ec587ae9095165eb51d9465853e18dfd86a1f"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00060.npz",
+          "sha256": "f67dccc5ac1ae11014fe5be2402a2e341a4787cecb00853566e8066e7248f1bd"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00080.npz",
+          "sha256": "5fac8529df55554c60e588838efd7110baa3bf4a8962aefb18d30eeea4f56c02"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00100.npz",
+          "sha256": "a993db89048d5626e472f25a638c82bc7fc3a5fe643db4080e7b5b648d8d50a9"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00120.npz",
+          "sha256": "41a6f1bf3e6cec772c22b3f760dd0128a4d8e8f988d3d08b4b1a18c0260fc8c9"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00140.npz",
+          "sha256": "091844d441a19f6c77701eeb0a2da1d7882577893096aa1d8824075315e32226"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00160.npz",
+          "sha256": "2cc0f3c212e91f4a1be464c5c5b62307a07b244df9237a222075aaad88e90550"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00180.npz",
+          "sha256": "c607025857a53fef8d39bca5a47e7371cd8899377fa9c630037d87dab12c2ef3"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00200.npz",
+          "sha256": "c78bd92f8acb35115f92e19916700f49207ab4196890d5546f6c8ea113770e44"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00220.npz",
+          "sha256": "b0d7c35aa657a9bd1bc1b50a2f43b41a392d5fd397bbfdb36c1ba404f575f9a6"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00240.npz",
+          "sha256": "e2760b18cda182540c33ebce47db7af6be11b7fd1e87e1411c6bb1c8325f8f77"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00260.npz",
+          "sha256": "5665fc22d4f24a300ee118340ff708a863e3ddce7fefa1ae879ed0835c4e1c1d"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00280.npz",
+          "sha256": "0602b2697aeb3009bb90001411d9ed87bffda8c2585f959d14ec587d92210486"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00300.npz",
+          "sha256": "896f5fcbb558019d0ccb2ebeff140c871d1a1702ebc3b36e57ffc1accbd4e772"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00320.npz",
+          "sha256": "ded21a2dac85ac93c91a47526c107250f91ed271478755cee5eb564c9a37f182"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00340.npz",
+          "sha256": "8376b2b9ecb518c6cbf32989f59bf618398ec81242bc10cdad9746f57eecf859"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00360.npz",
+          "sha256": "3153ae9a79513964342e7a8606648e6c173c6ceddc949a3e063e9f8bc6b00d3d"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00380.npz",
+          "sha256": "745c37d712c827f63508f1eb3973c8a8be9b9843a5459f2b725d4b438ab944c3"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00400.npz",
+          "sha256": "e5881cc1be6ce68b8eda0ebcd4b8d3dc726b8633dad45f953169c3cdddfec4dd"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00420.npz",
+          "sha256": "7fa0a3dee78ce0c4a931d94a5df3bea6ecda6289d10625983785799a8b2da6a3"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00440.npz",
+          "sha256": "668817bce77844d916ca5faad11a2658fcde1603fea2f84ca175d1f938dee759"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00460.npz",
+          "sha256": "51b37de9de2eec4c644a2fd07b36c926282a7e7e037747700d17a9efa2903a66"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00480.npz",
+          "sha256": "6ff81775b7e5f646e93407cf16c785fa423547c7a1a5f52a417e70eaa6d5bfb4"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00500.npz",
+          "sha256": "10133a882bbd6de0b3d8f747c1f0c7d95de0a774b3868cb89df11e4b041d48d6"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00520.npz",
+          "sha256": "16ef6a208247990352872804cc6e5f9780f0eb92123bd7089eae95898030cfa9"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00540.npz",
+          "sha256": "7065691eb817b24edf8065a558a5bed4fed6c446ff754f3638f2fba8f3da6b13"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00560.npz",
+          "sha256": "5beaec73373cf164c6ad17b732bc00b91794b448615d11f33cba0a69ac06802d"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00580.npz",
+          "sha256": "bc50f3db661843f62e28058db0e79fa925aa9c3ab6ebed2f6f2eaf8f5613fdfd"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00600.npz",
+          "sha256": "2b46499a7c7003880ec7d0d9819e0c81be0bf765ef1f462b572e831c7ad5bb4d"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00620.npz",
+          "sha256": "9682b1fb44153d78c0fcb3ada8f5d470eb33a0da77636f6c211c1a3664cab50c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00640.npz",
+          "sha256": "150f14e10e602407e0761d3f74f1f3ef643cf03e9cb2e51761574ff9da7edad1"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00660.npz",
+          "sha256": "a806bcf157b1136ae4dc269093bae2b450c3c3a4a455b24ef89e9a1f727eef0f"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00680.npz",
+          "sha256": "da9214b26aeaff62ce7e8500278e6dbe7ddc7409ddc6d0160c42483381eaf733"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00700.npz",
+          "sha256": "9990317dc08367d1ea71ecd2e6b1248b4f47fb73058e51d7fafea72b1b2cb4f1"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00720.npz",
+          "sha256": "aaa69bf7c646666d0c8c0959dedc3baa2b04829412d6a3b8b84b61c1c08cba34"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00740.npz",
+          "sha256": "bfc5032221ca93ad561e2f0c161ce762491a95ae9e729d5fea73df6744350aad"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00760.npz",
+          "sha256": "d789b97a21b6b690bfa724d69b71e2c470af2e6c608e9b3b36b0ca5aa046bd5c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00780.npz",
+          "sha256": "d47bdb91463757d296cc2aeafda86c0bb29651d0b7fee1934c1706a3b3ca24c7"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00800.npz",
+          "sha256": "9a54ed0c628d59e4a03a54a40eb6eca80491c349abd2e18171077655b11b012a"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00820.npz",
+          "sha256": "8e6319a45240890afe46b2b4fe03bf7ef46fe9dd6051cc5059e7a0e1de6a826a"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00840.npz",
+          "sha256": "acbf099f89b4a8d2f9cf794a5b32a78fed6e116b8526869659bb55ebc0e3b423"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00860.npz",
+          "sha256": "3068fe6102da6b920dd19e958fb7b1274ff3bf7178dad60e1e9ec65859254136"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00880.npz",
+          "sha256": "4251c0a6ebf88e765746f1a4b2406137055eb0bae2e4bea60d8db6a47f7dd9d2"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00900.npz",
+          "sha256": "6b05f7c77de084b58e84415bf2fc9281fc18db2aa8c70deaef9273fb9ed1761b"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00920.npz",
+          "sha256": "dd2e3418e95f60a2303bde2b2a16808089f39ca3300e1c36254ad87a2617a5b6"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00940.npz",
+          "sha256": "fc3100f67c3ee984ecc69ede4810067522efd2ba928eabf72af36182e9c7621d"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00960.npz",
+          "sha256": "da7ce3e5c1dabcff6f06be584befee66403a65326f65d01cfb35be6275145df6"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/00980.npz",
+          "sha256": "aba0c949ca2d6a836142ea0b32573eddf692b3e2a74b779b4d8be925ea50857e"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01000.npz",
+          "sha256": "cfc0ac1980e5e117bd98be6d3d07a8ce64957eadc6a7d11814819f159c485f34"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01020.npz",
+          "sha256": "e12df758aad73061cebce4eab9df4989cb954be607bca804186793fccfd4ff0a"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01040.npz",
+          "sha256": "0da70f3e171a45b89da99195662ac57122549bcf94eb51fefafb75013c67e2b5"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01060.npz",
+          "sha256": "65a25d7cd1e401137f4c5d14bcee04ea15d51e58e1ab7f8eb7a3d83cd802e427"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01080.npz",
+          "sha256": "7f775f9eb3b9b87b86a44fa0e10cc1b2de93ee82464b72a293777a00e765114b"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01100.npz",
+          "sha256": "2a6a84ca5f6334773d088f8a9b49d4b3551c51e64550a7162086a4b24acebd5f"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01120.npz",
+          "sha256": "cbd894a95853f579f77e8f5a9cab074cd61c6cc94a336001c21faf5f1432c607"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01140.npz",
+          "sha256": "9ba7bbbfa931070435ac96587092e77262f57adb10be97d5c95e44968be16e5c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01160.npz",
+          "sha256": "45cef34a52207876caa6441c52c0b8281b84cd8dd4f1bb5dc10d0f88275aa52b"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01180.npz",
+          "sha256": "30b61ba1ad1fcf065f212f57389a18f6fd67fb98e46c028f0d742a13cb8ae7ea"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01200.npz",
+          "sha256": "a8958a634495477f59afc8b1f49fa8b5037e9c62838cf543c364db7f3f89745c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01220.npz",
+          "sha256": "a1e75bbc4a6b300db11efdcf0530688718af383830e892c55816913f6404bdcd"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01240.npz",
+          "sha256": "d2eef065ef45d0e3456f3ad80fa8e6ab0b77486eb82fb04699fcc6eb10d79234"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01260.npz",
+          "sha256": "cc1d2545b7fb1d692ca4900097f2da223b0a14d569cc72a129eea222c3310364"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01280.npz",
+          "sha256": "7dc003cf443d388d065b798e7ff7f17e2b410bd1a8a2cbbc8baf2559d74b1c02"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01300.npz",
+          "sha256": "162c1e1a73c133af6257bdb4955b9920666c959e6250652ece69e1948c0e91f1"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01320.npz",
+          "sha256": "00bf28c2ec7089cadfb21974f52b7fa4e163885a1f710f3428307537b8eb7694"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01340.npz",
+          "sha256": "e889dc02350dd22b6d965d416ffa93c7c617f84bfaec41caf4d092b086b35cdc"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01360.npz",
+          "sha256": "647443fc1970874ca94279e4b0d91f36ef3ec1e9f3dec9bcb835e7f3cffe27c4"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01380.npz",
+          "sha256": "467baaee09ddfde7a4e701a6d36b967d82dbb78455872b5acf3af6525b82a736"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01400.npz",
+          "sha256": "8af261e303d9496a86ecd006008069cb3a89036b781bf5b23bf7ca4b4460f226"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01420.npz",
+          "sha256": "2bde2abcb09ce09ffb4a8f7d5c20fcf1d14340bc02b5a65b4ac4c8c6d1bc8d48"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01440.npz",
+          "sha256": "4b2234fad1ce97a550b81c8dbfd6f42a5df53cd4d3830c89a1286352609aebc9"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01460.npz",
+          "sha256": "abeded2b47c67450b9e2ebabe5a6b34258eb79a396c1eaa0cf591b8b32edecf5"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01480.npz",
+          "sha256": "82d4977132e65a778b76afe4a116e63ef039f9d7f6cd46e8140759ab43a2067e"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01500.npz",
+          "sha256": "c8193a4b74df75eba95dd5261593dab590a5875ae586dc3c69686afb099db310"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01520.npz",
+          "sha256": "d3897e4dec388fc96e1da49d2407cbbf16e48ebe7092d948909f7a932cbcf59a"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01540.npz",
+          "sha256": "58f0be19346412f3e195b264bc86dd43fd8ade6bcdb1969cd8befc37a903d395"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01560.npz",
+          "sha256": "155ae1f107e5f7c3c29889d64d7d246078f6a74ed99bf0b8e5481443ffeedc24"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01580.npz",
+          "sha256": "a0c9ded75b41316986b54da7e01c99893d0ed59104b6632e1e9ec4a648cc40ee"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01600.npz",
+          "sha256": "31144860745cfe8ed4abc3cd4d7cbf55d292913277c9e33b626bd522704931ad"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01620.npz",
+          "sha256": "b4ea10a5913458cfea8f7c5cb4c1c75156208373a4bb89ae3a95b2610f8a5b47"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01640.npz",
+          "sha256": "a54874844b7ba11932cd3d49fb6a6cf71880e15069e6b07be185352238c0dbd8"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01660.npz",
+          "sha256": "bb415cfbdcd77e2961357c27a187382d47103f0d046cdc693aa4f8a1d544ceca"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01680.npz",
+          "sha256": "a6d669c2c40a315deb2bb3e288b64a3f6f0b9aad2203342fa2755a8cac9d706e"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01700.npz",
+          "sha256": "3619f5ea6afa36d865f6200ef35e3ab059ce596a3827a48415b1672f57c03156"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01720.npz",
+          "sha256": "b54c67968608460de44cb3cbe2e6bfa465c9695670bb6d5ee71daff584ff11d1"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01740.npz",
+          "sha256": "14b8bba720011dfde460cd0c721f4aee5d2c553474c1fc4a93760312bb5d4f5c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01760.npz",
+          "sha256": "3cc19669899cedbde0da2ff988959253d9f19df5797d826ec465e67e1cfa2f05"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01780.npz",
+          "sha256": "1c8181e92482afcc2d51107203702050410520682645a46928e4fe8ae0694420"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01800.npz",
+          "sha256": "f5b46b9b7611fe5d38849796e51f70d348201dd83edf8578bd088aff6677e403"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01820.npz",
+          "sha256": "9357ef4d8bfffeeb6ecc93963e55f18671b25c4940f9d012f1bcd53f1bd910fe"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01840.npz",
+          "sha256": "ef9f9932e351d610514ede5053a5a6b140cb2369fa1a3cac0253983c37d767a6"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01860.npz",
+          "sha256": "aae508d5666b52b7211b440527f80335b3965db7394e090ec965b5fd05835366"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01880.npz",
+          "sha256": "e7743f0da7d06cf88f89a862cb94e914d43d83e24c09a124d9ccf6ca09c0f35d"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01900.npz",
+          "sha256": "7c66f17ac8cfd07249e345a45b00683daa284524ca5930ec10152e43dae57053"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01920.npz",
+          "sha256": "c2ac07d550bea37118e5a9f030577095eeef7460bc147a2d23e6531749cb2be8"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01940.npz",
+          "sha256": "c551178ce4d01e8abd634d5fd64722a5637af5716b996fb73f7369ddfe2dd778"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01960.npz",
+          "sha256": "3214c7c2911859d1f8d42b40793189056b057ab1e1541678bd7a14d741a311b2"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/01980.npz",
+          "sha256": "a21bd64e73b2a1ea2712acd990afcf594ed4b47b76037defe07ac2eef15028cc"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/02000.npz",
+          "sha256": "67112873a551c25e16b5b87cf4d9bb8b9676a336e72ec95d43f34c0433d019b7"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/02020.npz",
+          "sha256": "9e1403676701ae961f83a1d01b3f55a34c4df3788263e0b93ba536ce22be3134"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/02040.npz",
+          "sha256": "41874a3d79c727fd0ab9b1d142dba07df445ff3c8f82e6f06c9d7ac47e35cb34"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/02060.npz",
+          "sha256": "06f293044fa2af6302005da4c0effb80eed4dc8ffdefaae00ab1515fa53c5bc2"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/02080.npz",
+          "sha256": "0ecede7253c1681d99cc4e271df90bb86f2a68726e5383aebaa6b9cb377ed82f"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/02100.npz",
+          "sha256": "0482b486d652aa2afa8b28e925d885ae0842d232cb1aa6e95648b9df6b441d04"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/02120.npz",
+          "sha256": "19f56241a6022a1bf2ba8a381db9a0bd860eab2635a621359162a81d11371008"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/02140.npz",
+          "sha256": "8b55a4297c6894aa43a7f3f16364f828f79bd718d5db5fbeee3ffc3432a3b753"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/02160.npz",
+          "sha256": "c32795a36582c8895a421a50b73b88d6a7edc914db3542b5239d7c589961590c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/02180.npz",
+          "sha256": "2ec1edde86761048fda6e7e163a33f5ed911b80ac198e54bb0cd23a64a0bdf5d"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/02200.npz",
+          "sha256": "90fdb138b209a0ab96f42b0a9b9b060ede41214857f07a7405ed26cc4bdd68db"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/02220.npz",
+          "sha256": "287d40422bd0fda9066da18c8a82d3e99482dc9505dc899820044cfc6166a74a"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/02240.npz",
+          "sha256": "9c3d7baba2858947b3210a042c64e7c9d06e3e334107e7d5933c670c02feb277"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/02260.npz",
+          "sha256": "03f13cb69209ac33a37c6b4b2bc629ec0ce2ded8078a276765d4d99530d9443d"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/02280.npz",
+          "sha256": "8ce49dfc8152fdff1d081aa766de166d055844d66bc3f4ad6f54de9bf9caa2c2"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/02300.npz",
+          "sha256": "758a0fe1b3a7a99fe49e8417e1a0bccc7087698f5f43e569c006da335d1f69cd"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/02320.npz",
+          "sha256": "3a21ad7eca43a1686d10e6490eb68666c8457450421de5c43a43806e35b85bd6"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/02340.npz",
+          "sha256": "31c6546f791a8166b05b72b1574a4f57a2a4cb8fc39ee94ab9b69faed9f8f041"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/02360.npz",
+          "sha256": "e5c0116c2e337d410e88b5e96951b5d96cd4d4ded1d6379b37af505f058a0118"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/bge-m3/confirm_emb/02380.npz",
+          "sha256": "3016c52aa64cc4a5eb321ee9bb6b1e280fcdad2012c5ed46a512ee1659341310"
+        }
+      ]
+    },
+    "mxbai-large": {
+      "corpus": {
+        "identity": {
+          "dim": 1024,
+          "dtype": "torch.float32",
+          "max_seq_length": 512,
+          "model": "mixedbread-ai/mxbai-embed-large-v1",
+          "normalize": true,
+          "query_prefix": "",
+          "query_prompt_name": "query",
+          "query_prompt_text": "Represent this sentence for searching relevant passages: ",
+          "requested_revision": "main",
+          "resolved_revision": "b33106f585b9ce46904ad7443a3b52b7a63e231c",
+          "torch": "2.10.0+cu128"
+        },
+        "norms": {
+          "max": 1.0000001192092896,
+          "min": 0.9999998807907104
+        },
+        "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/corpus/corpus.npy",
+        "sha256": "dfbdef760f5e3181a82cb0276fd8f01dfe2acf06250698d3c3ad949b431a837f",
+        "shape": [
+          18891,
+          1024
+        ]
+      },
+      "query_shards": [
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00000.npz",
+          "sha256": "59ece8b925f54811d20632f31d86509094d81d306ab25b9bfca7b2e36934ab23"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00020.npz",
+          "sha256": "67e86c9d499051766bd3e1fa8d1b8fa39e5f4465cf54de841c705f0fa2b85541"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00040.npz",
+          "sha256": "07cd2006ff5a14da9434c08820b86b3f96077ee0a5291a211a0cf1704835f34e"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00060.npz",
+          "sha256": "def85516c22a3d9cec1fae5aa8d66650190bcdad840813c349f8fe59c508a32c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00080.npz",
+          "sha256": "a2ee617854816c8ccbe2f5e0f76b8205aeccb2891f13da93a0ee2c53ae528d55"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00100.npz",
+          "sha256": "a9b6523cf2c86c243595a13aca6bdda93ff1b8295db1f5771c0928c66f83d38c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00120.npz",
+          "sha256": "1a5baec307f5447c9f51a9c895be7b2d705356f71a27fb0a2e43c31a22abb06b"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00140.npz",
+          "sha256": "0b1810a272c10e0f567858563ff017f6ef004c23746c9343e1ce814a1dcfef25"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00160.npz",
+          "sha256": "65c0b7a88b28458a6e1c091216e7180ae71dfbf6ce7a45c6b5880be116839d91"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00180.npz",
+          "sha256": "490651df428f396f89fced42aaab41bb1fdb633b7087208a6f4bd0777f8abef8"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00200.npz",
+          "sha256": "f360c3e66ecb1dcf1118f318bd5c107e8585013488d9ba4d144241da57f78d03"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00220.npz",
+          "sha256": "7eebe219ac4e3c0cdfefa9f0c401f63fb80bbfc0021eba6e01257b485834a527"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00240.npz",
+          "sha256": "46e5b5e6cc40fdd97c4cb97641a1bf455b021ae79bf4f23a27266c8d59b7b1ec"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00260.npz",
+          "sha256": "0c0d31c10df4177056922b806b2df9ea87fe820aadba4738e2b7bb8e55929698"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00280.npz",
+          "sha256": "66c29ccf4e8dfb4fa578234ac9c692f0a77af14321e31a0d37001bd42d4dee4c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00300.npz",
+          "sha256": "f6ab1ec74b54025fbea63f53df22e076893b6cd75e55a562fc2e49a8b0ab6a41"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00320.npz",
+          "sha256": "2120b16e9084a25ce8f0ee0a3451aceeba17ead063d3fc24017cb27e4d2f8561"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00340.npz",
+          "sha256": "a9170f485af48051d58a2aafbe35ff141616dac5be624c53cb705c5e283d0a4e"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00360.npz",
+          "sha256": "c0131690673dc4848a3574e2aa17bb2546660965c7c1d7c79dd337fbafc8141c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00380.npz",
+          "sha256": "b2e384f4104c13ad6189374fde4f23cf3df8def4d125f0f5292c2d6464e504f7"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00400.npz",
+          "sha256": "de3353b049facf2331aa83962a0fdaf67cf5240d9a0ff5d9b9f12cdd8f4217e7"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00420.npz",
+          "sha256": "d0e91e962240c1f3b914a3721605960c4d2cf386a3a93b2c0a9c32c8b2d550c1"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00440.npz",
+          "sha256": "5031bbbb4c71b5ae5fc9bbf1ac05728adc6bd8779c8103ab9816230f1141cd74"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00460.npz",
+          "sha256": "ae366e51b60434e36ac39122904baf37db94357efb1911845c701ddd2b8c8852"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00480.npz",
+          "sha256": "44cfb69e5ddbbe50f7d775f3521a164af13311d48100a91131fbd81e08ddb9d2"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00500.npz",
+          "sha256": "7c3d584a8d80ce88d14d1f49d7f9532d6917c70fefacc0dd372f8af31b5c043f"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00520.npz",
+          "sha256": "bc0a071a6dcda0f595ae82c40640eff0ebf8c65b9941be8345893e7e9cf533ca"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00540.npz",
+          "sha256": "fd188193b63087533834e1f7ac1de08443cb4ef3208a7df525c4f27fae6ea09c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00560.npz",
+          "sha256": "71a7fad96636a928e8bb14e3c6d69abda865a4efeeaf6f1295d0483cf677e7ce"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00580.npz",
+          "sha256": "2e52f478e6096de17846fc819af17271be1aa8123cfc5f4e7f322dc960359c16"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00600.npz",
+          "sha256": "437309bc3e413814d195776f36ed15728afa1664e1ea7e4eab1e4c6bc093dc91"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00620.npz",
+          "sha256": "590c7f2f0664c0bd636b64fa752e8ee272cefb5ad906dbb54092e6fa22594577"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00640.npz",
+          "sha256": "ba548f616186073deeb1d5c8aa9847ec3476a721d6fa1544dd7f3306152409aa"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00660.npz",
+          "sha256": "0c8643e8525c4b895eb2c16df8b1c862f7c192aa9cdda683e58ab2adc787e3fa"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00680.npz",
+          "sha256": "1760279209798211447ce38dee40295f6b56cbd815e1575ee87f35f579133f14"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00700.npz",
+          "sha256": "1d2644671d3fd2e818aa7167ac0e3d62ce8e7e3eb61168aad9ebd9116d2c4694"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00720.npz",
+          "sha256": "fc05aa0c3d3c4493fbaaa758418f8bcf99a1cc2cacec62804912d508e28b00cb"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00740.npz",
+          "sha256": "163bbdd85e67fc8ebfcda537cafc642335bc9b75874dd40976ef1eff8c3a903c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00760.npz",
+          "sha256": "bb1a9768daad2790adbfd57b9dd06a45d29e5e3e067c2f06a219be8dbe79326d"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00780.npz",
+          "sha256": "0f699921ec086afc4190a0064547cf3e2a09089933f6f4645f4cc68627776b2f"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00800.npz",
+          "sha256": "65bb2734264e66a8a1ba797082c6ab7b703a8a7c44a634e86eff7c9be8c61073"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00820.npz",
+          "sha256": "8958ffa739d6df54eaa6bda8fc05d1787266c84ec79eb706b954a68ae1dfa5e2"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00840.npz",
+          "sha256": "0a4bdbdbd3b7e72bd163422580ffad75c4382fd17133af2741e086e0ae5bf5a6"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00860.npz",
+          "sha256": "07553776d15d72e578adbe0e9b483263c30f01ef78da613ff9a101546a2b916c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00880.npz",
+          "sha256": "f9377213bb17b2aa47e7a828e8d7de7d91e08b5a32a57b6031f17abde2d5ccf3"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00900.npz",
+          "sha256": "c54b0fc48280595f17e7bf6b9663f048cd80a22fb460b7b6e42b5d7d65835fe8"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00920.npz",
+          "sha256": "e61ea0c910f364e2fe7a5ed2d140d0d6b47e924da06bea8f91ccd0224989a501"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00940.npz",
+          "sha256": "041e858f146f3274d49b60ca4b4e6364b2f6bc8cd0efd220c7b8b16ce9117227"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00960.npz",
+          "sha256": "0d0c4ea9d08ef84402037cc9cae74701b3343c7031fb56d0f8473e294c3fd533"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/00980.npz",
+          "sha256": "c05e7a7ecaf36b18f5cf3fcd543f1e207a34fabe9bfc0f97e8e1de228e487894"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01000.npz",
+          "sha256": "1c38aecf562311a9c3228459f5cda1f453b4484a752485eee4034eb931b43710"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01020.npz",
+          "sha256": "05582504b00c6f0a7922d85f117b233d15252a9e1ebe4f37146c8ee40d6e39e3"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01040.npz",
+          "sha256": "43901731fa71a252eec5f6299052a2896dd30e2986eb816c0428ecd3decc84b6"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01060.npz",
+          "sha256": "afaaea3ddd3adb3fc85ea291d2f32d15ed99e979adbde3c95aa89cd7b11307bb"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01080.npz",
+          "sha256": "52d44fde3400ed2814b613ee2ef2d244548c910b2a9127e97b1c42f4f6eec34f"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01100.npz",
+          "sha256": "92c2419ba1de3ad0076648b3e71de268fb8727b7873be354a2efcbdf4e32f6df"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01120.npz",
+          "sha256": "05d3bb8fe6e5efa9201050221fd7154d7a65c5238a64a1b99471ca5f1bc9b470"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01140.npz",
+          "sha256": "2bbc6a72a05f3c6fbbd9411a129e4f1239254fe36a034c679bc52966fd7080f6"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01160.npz",
+          "sha256": "71c69feb4133b64ac8b011b44b514154895cd3b66a452a0e28ccdc16d5aa86bf"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01180.npz",
+          "sha256": "49ef2b697011484822bae669e484a6ade01a9179a4d9ffb8c3ad4b73433e6250"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01200.npz",
+          "sha256": "ea7036d4c5660c083167bf57db9e3eb757442ba62bd0aa32ad9f5578e0abc184"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01220.npz",
+          "sha256": "97e79be13cf4a1c0087aa333deed74e6375c919915b98174bfab5c53f2d75ef8"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01240.npz",
+          "sha256": "256ca05a14a59540e25c3f54954e552d001080de775bcdeabc2b24200e7bd72c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01260.npz",
+          "sha256": "3315bd31ab5f2a11838ad864b96cb1906dee16656ba07332039cbb2d42d038e9"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01280.npz",
+          "sha256": "5164b97b1c517762b4ee8d4a601551be15a1939a2cde2e9d2a646f27dbb46c50"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01300.npz",
+          "sha256": "6ca1669de8247b5a3a2c39e2cdcec09cdb035853a4b2f23eb033a5606554456f"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01320.npz",
+          "sha256": "06ea234d24239e87d63dd6c7238d0f2747d3a8ab83c7e5991cf16b56767abbb2"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01340.npz",
+          "sha256": "5360a96a87c9477b23bfd44303ee53fbea2ff18051fd012f8a1dc4435e00b683"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01360.npz",
+          "sha256": "c2d4344ba170541600527216414cb96255158f56f0f7f57fb86a35e827a9b114"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01380.npz",
+          "sha256": "b030463febfae333d929cef3f8b8ed0d3deb889f92d4a2d0c17c452ac11fa6db"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01400.npz",
+          "sha256": "2c8e33edd10ead8a715653d21184409b91f25bce237c6e7b0b4f7718fb86225c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01420.npz",
+          "sha256": "d14bc2cc442bc5e90dc1677a52d2d1c976297c8fa1ae9350b88feb36fe44312b"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01440.npz",
+          "sha256": "21f02ecf0e6d026bf7f4a7ec40ce52c76d71fa1b7137dd96fcee2246ab056fc2"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01460.npz",
+          "sha256": "730cb4b8d34752fd095fc9e88d176a0be29eeba07683a0b1a24cbcb89e478aff"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01480.npz",
+          "sha256": "2bdd7b968ea5c8f287bfb80af3455c1dc3d4b58355c4595b2b3f517e841375c6"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01500.npz",
+          "sha256": "ed4a6fadebcac85537cd753a363fee4c15402ca371315fe4b5a112faabb4f3bf"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01520.npz",
+          "sha256": "738b230cf67c6b86479f09fa7bb1a7e80cd2590dfdda7d3c7b7b24bb89f3693b"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01540.npz",
+          "sha256": "841f2283cbc290bd627cd406f1e12ff1c90e392078dc00836173edccb44f9713"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01560.npz",
+          "sha256": "16286bb883afd35bd3ae4b7a3f5dbc1635306c8c5629dc7ca5909bda35b0f9f8"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01580.npz",
+          "sha256": "d62c185e27bac50623535cd2881a233b0bcb3801cb31d387ea6332e11e268b6f"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01600.npz",
+          "sha256": "478caf50f950c264dbc92c7f1ef25e04bbaf3ce2e84172478fb99d3ab2ebfc1a"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01620.npz",
+          "sha256": "e9a2361134d1c25ab96581d632d7a1935cd49aba45f7798d42687a5091df065f"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01640.npz",
+          "sha256": "00cb5bfd8f8cc846214a2cd24b62d60e67ed8ba9a4575b04de87d21daead7b25"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01660.npz",
+          "sha256": "fb0f83c568d9cb50716777d8f06cab160c0d22e6372211a828c645ef692a8b1b"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01680.npz",
+          "sha256": "06ddac3a5580feffc504098e21e3f3958a4eee907667ec526eb265d105d64084"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01700.npz",
+          "sha256": "2881673442f1d869b3ed2cb997c5f1634f6854279d723713566b0b1ee3184502"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01720.npz",
+          "sha256": "504c75db318d7511cbee4a5b002acebaddb8c25bd3fd2a619f55113eef59025e"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01740.npz",
+          "sha256": "ca2766649b3f729bb6ff7caac817a283e33c6568e45379984336c433bf92c110"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01760.npz",
+          "sha256": "d6004739574ee09fd83e5e3a4733e3e37414f0816a0a17933935f0e0674b2a9c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01780.npz",
+          "sha256": "330223798176d9c4bb8284b7cf85bcfb44654d4ce7265d8306db76a782a5e5a4"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01800.npz",
+          "sha256": "ad2330bfde4a00e230ba2317fe7f2296370cdbd96613928930a3121abf99dd90"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01820.npz",
+          "sha256": "2ab53cb82b7ddc471c4b285410422c7dd37c07305a4f8a2e613a1e36fe607c36"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01840.npz",
+          "sha256": "17cf633df645483410666083872e3f9fe03f06ee4141376bb5295a24f45b56ef"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01860.npz",
+          "sha256": "2a1602d76d745b8fb66d8a78ba31927a37e51c048a5ea292c17e3e6420a73610"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01880.npz",
+          "sha256": "c36ed7969d5df68778e5e449a687e269e01c8288a8279a020f8d41dc4bb173aa"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01900.npz",
+          "sha256": "14a74c9be7dfd39630ab271ca7763e56b49ec1941a6a03ff63c81439b26a68dd"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01920.npz",
+          "sha256": "b66f08a201a677a64a031b3d5df736a26a47650ff06a95499a757f39f4a55b29"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01940.npz",
+          "sha256": "ddb6fe38bcd52c7c28db99fd39453ce3bb7ec97f94cd9aff3f2ec7045b149d5a"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01960.npz",
+          "sha256": "7a87348e058ce6b35015f013248f01f825cea7b8aa4a51934011160063ba9666"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/01980.npz",
+          "sha256": "37c5822da6fdfcc77c69e71878eb51405b094c8c3656fc701ee270dc90c7d41e"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/02000.npz",
+          "sha256": "19dc523ff0fe6bd369e081bb34bca57fb2593d7de30a35c6725ccdca0c0a45cd"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/02020.npz",
+          "sha256": "6ae3ab4645162913e3ad8edcf9dd78c3fec694ae47d4e96c0602d4c3ba441fdb"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/02040.npz",
+          "sha256": "04cd16af73cdde9833389df41b3aa4eef6269238456835e25749ab8e4d152698"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/02060.npz",
+          "sha256": "63f644c7b1eb32a00c7e9c34961ddd1c41f377e51242a8c9bafe4a63c06b74cf"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/02080.npz",
+          "sha256": "f67e7ff4f621c55350c0c5d27ac6db95a2001f16a33f3f6d30435cd2c5c8df48"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/02100.npz",
+          "sha256": "a801885e76700bf5f31cc82589254b9151d5150bbb59f9a87d485b668e0a9830"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/02120.npz",
+          "sha256": "ad85d4abe87b79a8bc38666fae69fda471924eb379e29f686a2a3b349e932e85"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/02140.npz",
+          "sha256": "a368f3c02c63adba97773ddbe74d2db7f045a07349d831cb85a1ed2b989677fc"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/02160.npz",
+          "sha256": "b1298113d34382d3f185132b7320a30bbc155b7b84b3119e78bbb7dd7110fafd"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/02180.npz",
+          "sha256": "34efcaca3a534c6547454f17cc5369bb4c07039da7ff2e18929bd8e87c7daa6f"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/02200.npz",
+          "sha256": "65445f1c835567ad9fad7d441f7e12b095fb0a349f2d78cd72948bf39f2a47d1"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/02220.npz",
+          "sha256": "f6ac2e6bd39e0f955be259bd9bf6ee2b2e7f58a65c8852c6b0488adab491fa68"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/02240.npz",
+          "sha256": "632b83d4e4e3dd09016ad61715169c60621e2f14d01d21a3f59ab2fc62879f1f"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/02260.npz",
+          "sha256": "8a0e0bd8afc3dd239d8efc14f91d6c05151c7937fb0c183f638768251560f0bd"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/02280.npz",
+          "sha256": "2bfa74ae67ad155f98558ae19684bd764ef2e36104bb4ab4bf1c7b1d3bc85717"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/02300.npz",
+          "sha256": "9229e95c8c67dddf99a89db35e3a84cfae86503657a35445d6657505ba046d13"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/02320.npz",
+          "sha256": "ce40beff9bf885b5e2055d709fdebd4d3c54f80e087931d32993b1b3129c9efc"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/02340.npz",
+          "sha256": "93c5112ca0e732ce935912ed35eacd1ad83fd1475860a69445bbab219b3472db"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/02360.npz",
+          "sha256": "c9106ad559bbcd60a5cb1f0d5692fce6624950060c1aaef4f9ee7791f863c19c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/mxbai-large/confirm_emb/02380.npz",
+          "sha256": "bdc4387fc441a5744072154cb62008b18e1008dd7abb4815c7b3635875c8eaa8"
+        }
+      ]
+    },
+    "qwen3-emb-0.6b": {
+      "corpus": {
+        "identity": {
+          "dim": 1024,
+          "dtype": "torch.float32",
+          "max_seq_length": 512,
+          "model": "Qwen/Qwen3-Embedding-0.6B",
+          "normalize": true,
+          "query_prefix": "",
+          "query_prompt_name": "query",
+          "query_prompt_text": "Instruct: Given a web search query, retrieve relevant passages that answer the query\nQuery:",
+          "requested_revision": "main",
+          "resolved_revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+          "torch": "2.10.0+cu128"
+        },
+        "norms": {
+          "max": 1.0000001192092896,
+          "min": 0.9999998807907104
+        },
+        "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/corpus/corpus.npy",
+        "sha256": "53cb67f95f9ed7a0063eef214453eba54678e858ac6733de8e963f98d7e65ce6",
+        "shape": [
+          18891,
+          1024
+        ]
+      },
+      "query_shards": [
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00000.npz",
+          "sha256": "c277e12e624e8191849f94231ce53e1605d7d96c8e414d56b18b19337ec1bef7"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00020.npz",
+          "sha256": "14ab468faba2c668dfab96225f2aaab7bde8fc468531020c981f15290853f1bc"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00040.npz",
+          "sha256": "027b47b46b27ba067efd6308528df4b3fdc926ca3b7fd5d3f1b4455f63a29406"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00060.npz",
+          "sha256": "c4ba15cb9799d0cf1e121484a293b1858da74d7c27c67342537f826cb7331b35"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00080.npz",
+          "sha256": "62ba70ac8e40bf8c63f4baa9ee3637da2385a3c754cb075b67ced63b3021132e"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00100.npz",
+          "sha256": "9fd5533094e7817ff3796511ad5d352580245e0dbe70a9f7d39b6ca2dd2052af"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00120.npz",
+          "sha256": "6cf5bccb5410b0c16d7b8a22c911cc73d22163b865f5e173f9d393d35fda6205"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00140.npz",
+          "sha256": "80b8a86ec1d50f31fbb43524020a8ed3e847e6016b8f6297a8f1231f826ee6f5"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00160.npz",
+          "sha256": "addeca3e1b1c0023cc0c0572b4d0fb231d07ad6367433ac4126c120890b80462"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00180.npz",
+          "sha256": "16d390b5f5790db003dda3ef3704b110a39c8ad65146a8bc8dff20dbab61c16e"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00200.npz",
+          "sha256": "56e6f97b156c4c2429f6d5d413f83dee4eb69098d7f379713e7472e39ab593f2"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00220.npz",
+          "sha256": "4fd5cdd134c482bff288f404ae1c3398607a6f9c1a780426f6650d69ca5b5d42"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00240.npz",
+          "sha256": "613f5f876bfe4d5e31b7c959b5d3dbb5b58d680c7c31ec35d7a4de557847f3cd"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00260.npz",
+          "sha256": "081fc4bd018790e4476a742ac71523c6daa27edde41dc6b8690192246a576ea5"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00280.npz",
+          "sha256": "d1d4f002de44b056a5be3f007ce521683e97ea6e2cb0cbc665c2452bd0f202e1"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00300.npz",
+          "sha256": "7305a3b0222b1577d4637681e64f8fbbc4009a30d0ea85d25e9fe36e15e38c2e"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00320.npz",
+          "sha256": "9a2a34da5626fe8e7e9761a8c1be6b60261c86a5cf3b6312f978528196217de7"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00340.npz",
+          "sha256": "8907f2114b47b8d299bf4a56977c5939a198a9a2c3317fc2e023ae2c8a6bf542"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00360.npz",
+          "sha256": "9c19a2fbfb93717b052c4b7311daa69e5ff921de94d77cfd2755c6c7ac97a5da"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00380.npz",
+          "sha256": "37066aa893cc4512e404c3be5b87e6e768985c5b60d26a61de1930992598a74a"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00400.npz",
+          "sha256": "de915b0e3471a09b79ffb60484854d08bc49813f98258ddbbfef7ea4a48fc424"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00420.npz",
+          "sha256": "341eeeb7cb6c195b5bc448a5bd32f63fe5c6d84084a43640169607f6d6deb503"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00440.npz",
+          "sha256": "b3daa7f12a033cbe0c08243b024cf7c07733ba15bdde4de2f3aa06d522743cec"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00460.npz",
+          "sha256": "782dd27fd112a4fa87c245f2468ba2c16c2efe42a93d8b2de5d433dafbc0f270"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00480.npz",
+          "sha256": "4f2329d79d35f87ea93b662af90f2ed500826c3d091011f4220abb6260b8be0d"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00500.npz",
+          "sha256": "109c8408f9b5cdfb08bb0624a236b374eca16ab979a2666d0020dab1b4eb4001"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00520.npz",
+          "sha256": "a20e2c35104a46aca5bedebd6956a0a9b7ba57b61b192712465fc8e78b709bcc"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00540.npz",
+          "sha256": "3c78de7213737fc05b7f135aff2453f67ef4e5f70c7e327fe00453055c523f58"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00560.npz",
+          "sha256": "5a92f139fcda2eec90791e3ee61163af0d4f3b7f5a6c20314f654673b2a12a98"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00580.npz",
+          "sha256": "7b4b5354fad0c747a8d8dfb6533832272dd6a598a46a1515522913b98494bf01"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00600.npz",
+          "sha256": "6757aba9afc037d5730172bb6b9580fb34aa54d7d56131016dff5e4055d14762"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00620.npz",
+          "sha256": "1851bb9c7524195c4928a2ac3c94a926b9b5ff9e66631301e5192141d2643fa4"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00640.npz",
+          "sha256": "425ea58fa4f5a84dd7f7c08d756be4f423d9b28f980dde8081add126745bdb12"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00660.npz",
+          "sha256": "0bc6b7e4aaa127bfb3bc36cafd8f555ec0f321f25c044493cab7eefef255a175"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00680.npz",
+          "sha256": "d371f3ff0b2061a182bae163ef023b9cac74a946dd2fef1cdcb63bd213887732"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00700.npz",
+          "sha256": "aa8fbb6c59b984ab8c4d9534d3162f5c0feaeb684a836f505b9bfed7604f3855"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00720.npz",
+          "sha256": "b5ab6c829f074bcced9d2b996aa73a11d9434a235f64098f3abe070c80bd696d"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00740.npz",
+          "sha256": "2f252239d54a350b66cb828e6b95ec57216e685d3351dc0234ae2533f72c168b"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00760.npz",
+          "sha256": "32546f92bb128c8e763460dec21dba83855b766ff155df45554ce5b71d9034bb"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00780.npz",
+          "sha256": "864f3efae7cc6d447cb81cc37ce6fba6dd34701e09b24285006018440160ce8f"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00800.npz",
+          "sha256": "ebcefef3c0112f5a3aae357712d555e1fce505c07bebfa86e145a3ed0cb90468"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00820.npz",
+          "sha256": "98ec138adacafaf906c561cf8a4eaf0cdee96c2c14555d10fc4791122f686f21"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00840.npz",
+          "sha256": "4e028d856528a8299e6e5abcfa2a275cf80913b4e5b366a82bf9cd541251eec0"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00860.npz",
+          "sha256": "995164a8de89bff35ffa7ac92227db2105f8df34658a4de2a50a0509c8fa8b30"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00880.npz",
+          "sha256": "45cba7a9460d924a1ed6481669fade40e99e6dc33fe838a511b9be2b37887115"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00900.npz",
+          "sha256": "0b09abbaed4cf24ff79d7e4658fe7cac91c4db583bcc30ac68881706319a5821"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00920.npz",
+          "sha256": "b81c97339e8ee2e8380c77277874175d7d4bfb3883f349e55ec729a8cf3b278b"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00940.npz",
+          "sha256": "0a5dd1a8b22fbffdc431755c2c9d817f457ef5fa58eaa6ba9ad1d42124306d3f"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00960.npz",
+          "sha256": "3605e86c486511fee09f875660d5d43915b90efbb2432f7473282f93d71ec2b3"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/00980.npz",
+          "sha256": "01c5b46c19ddbdc0a9f76f43d7cdff997bdf6dedf61715ec39cbecb7209fd323"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01000.npz",
+          "sha256": "2c47344c7eade142aaf9e5796ed08d9095fbcdca4f9e50e857794c60c37f5668"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01020.npz",
+          "sha256": "ff64def18eb0cd708fa693953ff0ef8ac1bfd35061388dcf1391cc06797d681e"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01040.npz",
+          "sha256": "8fe76dae121a24850000c9717cc8be7768a2f4f55f3e1461189bfd368f2a23b5"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01060.npz",
+          "sha256": "9ef3e971dbfa2a2dd7694b7e1a62faa01033901f143c43ed3c0d21ad8dfe833f"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01080.npz",
+          "sha256": "e22db9a6a1d199ca7d1f4f78947b314d92c1a0e0e22e54a68217464c361cd334"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01100.npz",
+          "sha256": "8ead83db839739d78d21ea3cc33bbce51d13c956e3a2e0a489751b0e476f46e9"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01120.npz",
+          "sha256": "f8f809ab5dff0a248ac2cac5af94f26d36a5050d9c33af6832fc9b02d7a1f152"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01140.npz",
+          "sha256": "ad2e8cdadb719efff8fe4ab8aff29a1fe59623c78a227d67f912434cf67cfb4e"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01160.npz",
+          "sha256": "8650211b236ba31883885a86900a9d2b797d5bf400ddbca0ad9209eb07090779"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01180.npz",
+          "sha256": "7f0f99bddcf93ad37634a172b40333183e01eb96d7648cddfd01416c42b26f89"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01200.npz",
+          "sha256": "ba4267c1594e605c94858b6e8fe74e712441ec711033c882823f1791bf0c2f68"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01220.npz",
+          "sha256": "05e77ec247812d8aecd1463ccd71218d98218ddaa4b07cc7eaabf1a54abb5095"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01240.npz",
+          "sha256": "b4b2788de1fd034263f63fa1820ad4fb77c118cc6087453897957379a172f8a7"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01260.npz",
+          "sha256": "966d4377587fbb1b247357f613e0081a991c019b0349735213283ec98b3be069"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01280.npz",
+          "sha256": "dc7a1d02bbf41329638df60dc6ed5be4d4ec6af8cb4cdc57ef566f0be3491d12"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01300.npz",
+          "sha256": "4bf61b8c0f49eb5f821e25e3d8de22f7e17eca2fb8383995bead398891c625fb"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01320.npz",
+          "sha256": "9d7d4451a7edd2d13d9e72d30f4e15875f00b6b34a0fe4b48851438d06d14f7e"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01340.npz",
+          "sha256": "248115e561ce61559c1c40996342a6091585f2ebf70707ecd8d1e31a688de0ff"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01360.npz",
+          "sha256": "9e64dcea6af463869eafd140c4918d81162b3db18cf6ce32750418499f4c3a4c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01380.npz",
+          "sha256": "02078f1430d04a11a06d1aa6d42757f776c27d38594062a3379bf8c442298f66"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01400.npz",
+          "sha256": "af975e839ac7fd7c358e01d3a6a5485c9bbf175d7e4aca8a1fa88b2cea36de71"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01420.npz",
+          "sha256": "61e7148bedc4b55ec277cd14aaab773eba797c45e17365df63196302f4db6bf9"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01440.npz",
+          "sha256": "f43a9ca59200178204691333fee5e842c18f92523c00b1e2dea219a89687807c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01460.npz",
+          "sha256": "39908d075157574b6a029ea431d1674f3ab90093c786e553bd229fd3d2e142e9"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01480.npz",
+          "sha256": "6595e5c024219e86c010b45333c59fb0e0119cf01970828f929299289504ff5f"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01500.npz",
+          "sha256": "239b6d82d9a251cf8f2270091ed70c4dabaec244294166ac581299936553acba"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01520.npz",
+          "sha256": "6ce971688ca7df3480e41e48fb82eb07a3008dbce66fa916bd42b210ce7bd042"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01540.npz",
+          "sha256": "50a9a81f4c7900e0510ef7373f0a3306333940f7dcf1b7e8d3c292c8d0afaffa"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01560.npz",
+          "sha256": "6fb1d032151699257577d6e60c0256450d56073858feda9b56c7d9595e2872e9"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01580.npz",
+          "sha256": "9315f2a374e82a4c178c102c87d8be27b5a74b41a55cfe69eb3272ed2e4f744f"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01600.npz",
+          "sha256": "7e5e7942cddfb36d6a53fa2abba4bf3c333931cd0860a8f160fbebd992ffcdeb"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01620.npz",
+          "sha256": "dc7bd973e1dfc0cef89f9fc67e802b54257b62f495f5575b3b16fd710f1d0daa"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01640.npz",
+          "sha256": "7d935d87f8d6f97bb16e0c8eb7e64c2d0e47f991c1260b907267a5d99d8ada71"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01660.npz",
+          "sha256": "6717570169f69a69c550525d7eeb2893ca421dc437d9ea4feadb19f6d93a111c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01680.npz",
+          "sha256": "6450dd088aa546fa12d03352009934a4fba9f67e7f75103261f94a069fe0d48e"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01700.npz",
+          "sha256": "d562d73518f6ecc310addb7f2f2a00dc3e7b5b36517ed9e437cb85526d17b450"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01720.npz",
+          "sha256": "c4241c6cd70e2cfa979e1316a397454f3532511aeb0787bb21132e0f41691c6c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01740.npz",
+          "sha256": "909655189ff2b8ce2db254eeed60841d192f3cb7f966d561c43fee185f76671c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01760.npz",
+          "sha256": "3a8070853e83e72d3b42237d165163efd2fa0a48b547100140c9dcfb22a723ba"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01780.npz",
+          "sha256": "7b0b8cfa8db447c3a40174413de035a64e23ca59adfa16d5a1f2d04a08881d46"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01800.npz",
+          "sha256": "211c2968059656fa38d1e4771adf195f5d1b3fd4bea553dbd434fcda7e657fdf"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01820.npz",
+          "sha256": "43953ff628b92c1d67a867e3f9382141cf0c5bd9b70b76ed46d43b3e5ac0092e"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01840.npz",
+          "sha256": "9bc971549bdfba67fa602700f0f9ed7a3cac63c3117615934ab6e43b5ff56473"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01860.npz",
+          "sha256": "6a2869d5f5109b24ef74addd34a4c730b527380a9408a431d3307cd74da58b79"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01880.npz",
+          "sha256": "c5fc46575f838bb740edae3d1950a11abdf08f97fbc8b9adcb474cad562b3151"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01900.npz",
+          "sha256": "70296bfd11367a061ab284a3b509a0da549eae738fd2823e4aa557c1d8364645"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01920.npz",
+          "sha256": "43aac16dad330431ce6bb1aee0b12da294c72bc331465c1b37a846c38348eb8b"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01940.npz",
+          "sha256": "282284d3c8e1813b2850da303d8991623d3e598c3a34af72c9cf7ff47123ee35"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01960.npz",
+          "sha256": "1ebc2e5b3a3e4eddb0eca59cfa215500f1d99c876e8bb8c691b2edd527b15c7c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/01980.npz",
+          "sha256": "25d84a15c6e412d28ab7083a4ab85ee358d0641cfd13562f4238234b1d556abc"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/02000.npz",
+          "sha256": "5a0f429f7d394e4d82a61e2301b826502b080720fe273ccb61445c87165d16f5"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/02020.npz",
+          "sha256": "262cb8f7760f075144d7bfbd3d807691b04918384bf49a9579bd59f6447980d7"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/02040.npz",
+          "sha256": "d5572216cde84adf2804ce9e3a8d54fe9b7f2c144eb2330d8da24a3428e4ad47"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/02060.npz",
+          "sha256": "54a6332e1eaded61f68f7fde8d4c05ad1e5217c048cdb02a0663ccd84d614a67"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/02080.npz",
+          "sha256": "59c6d38732d6c9837a2565729bfb5004a4eaad793ccbc8da45e2151eea0f18f4"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/02100.npz",
+          "sha256": "da5dc345b335bd7e87ef9b5a6010e0ac520aeb1a91b12cf2b6a4093755bec6c7"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/02120.npz",
+          "sha256": "21768826a3d4caa22d48dda04c5b805ca2aac995d3d99bdbf47d9ca9c372e447"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/02140.npz",
+          "sha256": "2970b9253c9a97431a1a332a58459ada9542ffe40b243d2ad7ebfe0acda59b18"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/02160.npz",
+          "sha256": "d7eea9ca9182716cf951c6b990b810318ff53370d734b6a997d3822cfe180639"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/02180.npz",
+          "sha256": "5205ea9f4de4ad97348c983d8c093a4babf0a24dfa31b5e26f762396fe86026d"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/02200.npz",
+          "sha256": "760065927cef38acc92c82ec6d9be72d29ea5cac8a9a2f4ca8c4338310a502ef"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/02220.npz",
+          "sha256": "1325e8d97f09750701c5bacfaa5124e3dd515e6fffe2bb6c4bc1689d765efc8c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/02240.npz",
+          "sha256": "669e0eed65bedc9fb28be6cdff4bf6b913364c366c2aadcc892cb97bddbd71b9"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/02260.npz",
+          "sha256": "1b9d8cd37c839a0d000eea37562e2822ac0822d3d838538d24ffb4ab86aa409a"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/02280.npz",
+          "sha256": "71ac5f477538315614480c0080629dae9bf10e34d634c16b1b6bbb69440a269f"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/02300.npz",
+          "sha256": "2400c1f470e1d02129df05dee552c8b5eb8e3acdb8c8cdb97ae5b4e8b7c7ac4d"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/02320.npz",
+          "sha256": "b5d7dc87fb8b86e6200054dc1b9440af57b2b6afd520a9522edbb8a9400b9796"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/02340.npz",
+          "sha256": "7ce055ee36245eb872a9eb076cfb37cd5fd380d21bdde198c9e03dd65b55c54c"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/02360.npz",
+          "sha256": "1252f744b88085cffe27a35e38280e0b70058e561fa5a7ca1c3b97e51d7baa36"
+        },
+        {
+          "path": "/home/research/rag_novelty_12h_v2_4_out/qwen3-emb-0.6b/confirm_emb/02380.npz",
+          "sha256": "d9fc60ccdbc939067d60fab22340d4790831b888fdf325510d4f51319d27f52b"
+        }
+      ]
+    }
+  },
+  "numpy": "2.5.4",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "protocol_sha256": "0daf2fe61309ce81d40fa99a4628f10b59cd46786951beabefc82f20d78051d4",
+  "python": "3.12.3",
+  "query_freeze_sha256": "1fa432827582a11911acd615f735db73c17230a4da2b0c9772fca55eb0566095"
+}

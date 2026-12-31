@@ -1,0 +1,17 @@
+{
+  "original_blind_sha256": "0fffa23d028c63b553bb0d679e65c3a9ba9fe4b2b09d845fa6b6ee090fc7eac1",
+  "items": 1076,
+  "questions": 437,
+  "question_response_pairs": 778,
+  "distinct_strings": 601,
+  "unknown_items": 269,
+  "frequency_histogram": {
+    "1": 448,
+    "2": 110,
+    "3": 32,
+    "4": 8,
+    "5": 1,
+    "6": 1,
+    "269": 1
+  }
+}

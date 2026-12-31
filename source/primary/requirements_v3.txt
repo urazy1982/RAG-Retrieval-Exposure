@@ -1,0 +1,6 @@
+# Install on top of the working v2.5 environment (torch / transformers / numpy already there).
+# The client minor version must match the Qdrant server image (start_local_qdrant.sh: v1.15.5).
+qdrant-client>=1.15,<1.16
+pytest>=8
+numpy>=1.26
+scipy>=1.10

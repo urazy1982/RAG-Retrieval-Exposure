@@ -1,0 +1,6 @@
+# Install within the user's EXISTING RTX-5090 virtual environment. Keep torch/transformers pinned there.
+pytest>=8,<10
+numpy>=1.26,<3
+qdrant-client==1.15.1
+sentence-transformers>=5.0,<6
+huggingface-hub>=0.34,<2

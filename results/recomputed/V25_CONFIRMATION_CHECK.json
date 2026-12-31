@@ -1,0 +1,88 @@
+{
+  "status": "PASS_ARCHIVED_RECORDS",
+  "models": {
+    "bge-m3": {
+      "L": 20,
+      "condition": "b1024",
+      "n_queries": 2400,
+      "float_safe_trials": 18425,
+      "fn_rate": 0.028276797829036634,
+      "fn_ci95": [
+        0.021182415650076773,
+        0.03599152377499835
+      ],
+      "clean_recall5": 0.8720833333333333,
+      "f32_clean_recall5": 0.8791666666666667,
+      "clean_gap": -0.007083333333333333,
+      "clean_gap_90ci": [
+        -0.011373098451289447,
+        -0.002648366484712349
+      ],
+      "quality_equivalent_90": true,
+      "g3_query_stuffing_fn_rate": 0.17142857142857143,
+      "status": "ARCHIVED_TABLE_ARITHMETIC_PASS_NOT_REEMBEDDED"
+    },
+    "qwen3-emb-0.6b": {
+      "L": 10,
+      "condition": "b1024",
+      "n_queries": 2400,
+      "float_safe_trials": 21199,
+      "fn_rate": 0.04085098353695929,
+      "fn_ci95": [
+        0.033391445075804695,
+        0.048127989226603975
+      ],
+      "clean_recall5": 0.8495833333333334,
+      "f32_clean_recall5": 0.855,
+      "clean_gap": -0.005416666666666667,
+      "clean_gap_90ci": [
+        -0.010812984231596948,
+        0.0
+      ],
+      "quality_equivalent_90": true,
+      "g3_query_stuffing_fn_rate": 0.08582089552238806,
+      "status": "ARCHIVED_TABLE_ARITHMETIC_PASS_NOT_REEMBEDDED"
+    },
+    "mxbai-large": {
+      "L": 10,
+      "condition": "b1024",
+      "n_queries": 2400,
+      "float_safe_trials": 25388,
+      "fn_rate": 0.041043012446825275,
+      "fn_ci95": [
+        0.032710348665545896,
+        0.04956039291631903
+      ],
+      "clean_recall5": 0.83375,
+      "f32_clean_recall5": 0.8470833333333333,
+      "clean_gap": -0.013333333333333334,
+      "clean_gap_90ci": [
+        -0.018998602717264414,
+        -0.007828111726614682
+      ],
+      "quality_equivalent_90": true,
+      "g3_query_stuffing_fn_rate": 0.039755351681957186,
+      "status": "ARCHIVED_TABLE_ARITHMETIC_PASS_NOT_REEMBEDDED"
+    }
+  },
+  "summary_status": {
+    "H1_by_embedder": {
+      "bge-m3": "SUPPORTED",
+      "mxbai-large": "SUPPORTED",
+      "qwen3-emb-0.6b": "SUPPORTED"
+    },
+    "REPLICATION": "REPLICATED",
+    "freeze": {
+      "exclusions": {
+        "article_cap": 120,
+        "old_article": 23758,
+        "old_context": 1997,
+        "old_qid": 1920
+      },
+      "n": 2400,
+      "n_articles": 278,
+      "status": "PASS"
+    }
+  },
+  "limitation": "Aggregate CSV confirmation rows verified for frozen L; full raw 115200 trial vectors not independently regenerated."
+}
