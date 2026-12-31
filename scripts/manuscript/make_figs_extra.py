@@ -6,10 +6,11 @@ import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
 pdj, ptab, out = sys.argv[1:4]
-plt.rcParams.update({'font.family': 'serif', 'font.size': 8.5})
+plt.rcParams.update({'font.family': 'DejaVu Serif', 'font.size': 8.5})
 C = ['#2f6fd0', '#e0662d', '#23a26d']
 def save(fig, name):
-    fig.savefig(f'{out}/{name}.pdf', metadata={'CreationDate': None})
+    with matplotlib.rc_context({'pdf.fonttype': 42} if name == 'fig1' else {}):
+        fig.savefig(f'{out}/{name}.pdf', metadata={'CreationDate': None})
     fig.savefig(f'{out}/{name}.png', dpi=600, facecolor='white')
     plt.close(fig)
 

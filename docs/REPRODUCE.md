@@ -2,10 +2,12 @@
 
 Run `python3 verify.py` on a fresh extraction. It checks the released files, the item histogram, the primary contrasts, sampling strata, exploratory bounds and the M1/M2 paired outcomes. For Git checkouts, the included attributes keep line endings stable. Run analyses in a separate copy because some scripts overwrite archived results.
 
-The figure scripts require Matplotlib. From the root, create a new directory called plots and run the following to regenerate Figures 1, 2, 5 and B1.
+The scripts generate 600 dpi PNGs and vector PDFs. Figures 1, 3 and 4 were regenerated with Matplotlib 3.10.8 and NumPy 2.3.5 using DejaVu Serif. Rendering may vary across versions. Run these commands from the repository root to regenerate all six figures in a separate directory.
 
 ```bash
-mkdir plots
+mkdir -p plots
+python3 scripts/manuscript/make_fig1.py results/recomputed/PATH_DECOMPOSITION.json plots
+python3 scripts/manuscript/make_fig2.py results/recomputed/PATH_DECOMPOSITION.json plots
 python3 scripts/manuscript/make_figs_extra.py results/recomputed/PATH_DECOMPOSITION.json precision_extension/results/tables plots
 ```
 

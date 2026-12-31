@@ -9,7 +9,7 @@ models = [('bge-m3', 'BGE-M3'), ('qwen3-emb-0.6b', 'Qwen3-Embedding-0.6B'), ('mx
 steps = [('f32_exact->f32_ann', 'Graph\ntraversal'), ('f32_ann->bq_graph_f32', 'Binary\ncollection'),
          ('bq_graph_f32->bq_ann', 'Binary\nscoring')]
 GOOD, BAD, NET = '#5aa469', '#d9534f', '#9a9a9a'
-plt.rcParams.update({'font.family': 'serif', 'font.size': 8.5})
+plt.rcParams.update({'font.family': 'DejaVu Serif', 'pdf.fonttype': 42, 'font.size': 8.5})
 fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.9), sharey=True)
 for ax, (key, name) in zip(axes, models):
     s = 0.0
@@ -32,5 +32,5 @@ for ax, (key, name) in zip(axes, models):
 axes[0].set_ylabel('Change in weighted exposure (pp)')
 fig.tight_layout(w_pad=1.0)
 os.makedirs(out, exist_ok=True)
-fig.savefig(f'{out}/fig3.pdf'); fig.savefig(f'{out}/fig3.png', dpi=300)
+fig.savefig(f'{out}/fig3.pdf', metadata={'CreationDate': None}); fig.savefig(f'{out}/fig3.png', dpi=600)
 print('ok')

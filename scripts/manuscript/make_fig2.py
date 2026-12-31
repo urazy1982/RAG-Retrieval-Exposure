@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 d = json.load(open(sys.argv[1])); out = sys.argv[2]
 models = [('bge-m3', 'BGE-M3', '#2f6fd0'), ('qwen3-emb-0.6b', 'Qwen3', '#e0662d'), ('mxbai-large', 'mxbai', '#23a26d')]
-plt.rcParams.update({'font.family': 'serif', 'font.size': 8.5})
+plt.rcParams.update({'font.family': 'DejaVu Serif', 'pdf.fonttype': 42, 'font.size': 8.5})
 fig, ax = plt.subplots(figsize=(6.4, 3.2))
 pi = np.linspace(0, 100, 201); bes = []
 for key, name, c in models:
@@ -22,5 +22,5 @@ ax.set_xlabel('Baseline exposure prevalence π under Float32 HNSW (%)')
 ax.set_ylabel('Implied net change (pp)')
 ax.legend(frameon=False, loc='lower left')
 for sp in ('top', 'right'): ax.spines[sp].set_visible(False)
-fig.tight_layout(); fig.savefig(f'{out}/fig4.pdf'); fig.savefig(f'{out}/fig4.png', dpi=300, facecolor='white')
+fig.tight_layout(); fig.savefig(f'{out}/fig4.pdf', metadata={'CreationDate': None}); fig.savefig(f'{out}/fig4.png', dpi=600, facecolor='white')
 print('break-even', [round(b, 1) for b in bes])

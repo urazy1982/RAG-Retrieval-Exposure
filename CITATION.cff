@@ -1,9 +1,10 @@
 cff-version: 1.2.0
-message: "If you use this software or its results, please cite the article below."
+message: "If you use this software or its results, please cite the unpublished manuscript below."
 title: "RAG-Retrieval-Exposure: Reproducibility Package for Configuration-Dependent Poisoning Exposure in Quantized RAG"
 type: software
-version: 1.0.1-student
-date-released: 2026-12-31
+version: "1.0.1"
+date-released: "2027-01-01"
+repository-code: "https://github.com/urazy1982/RAG-Retrieval-Exposure"
 license: MIT
 authors:
   - family-names: "Ünal"
@@ -22,7 +23,7 @@ keywords:
   - vector databases
   - security auditing
 preferred-citation:
-  type: article
+  type: unpublished
   title: "Configuration-Dependent Poisoning Exposure in Quantized RAG"
   authors:
     - family-names: "Ünal"
@@ -31,6 +32,5 @@ preferred-citation:
     - family-names: "Yavanoğlu"
       given-names: "Uraz"
       orcid: "https://orcid.org/0000-0001-8358-8150"
-  journal: "Applied Sciences"
-  status: submitted
-  year: 2026
+  status: in-preparation
+  year: 2027
